@@ -1,0 +1,35 @@
+# ### Resumo Estatístico - Sucesso
+# POST http://localhost:8000/api/v1/estatisticas/resumo
+# Content-Type: application/json
+
+# {
+#     "valores": [8.0, 10.0, 7.5, 9.0, 6.5]
+# }
+
+
+# ### Distância Euclidiana - Sucesso
+# POST http://localhost:8000/api/v1/vetores/distancia
+# Content-Type: application/json
+
+# {
+#     "vetor_a": [1.0, 2.0, 3.0],
+#     "vetor_b": [4.0, 5.0, 6.0]
+# }
+
+# ###
+
+# ### Resumo Estatístico - Erro 400 (menos de 2 valores)
+# POST http://localhost:8000/api/v1/estatisticas/resumo
+# Content-Type: application/json
+
+# {
+#     "valores": [8.0]
+# }
+
+# ### Resumo Estatístico - Erro 422 (todos os valores iguais)
+# POST http://localhost:8000/api/v1/estatisticas/resumo
+# Content-Type: application/json
+
+# {
+#     "valores": [5.0, 5.0, 5.0]
+# }
