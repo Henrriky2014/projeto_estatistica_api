@@ -1,11 +1,14 @@
 # ### Resumo Estatístico - Sucesso
-# POST http://localhost:8000/api/v1/estatisticas/resumo
+# POST http://localhost:8000/api/v1/vetores/escalar/2
 # Content-Type: application/json
 
 # {
 #     "valores": [8.0, 10.0, 7.5, 9.0, 6.5]
 # }
 
+GET  http://localhost:8000/api/v1/
+Content-Type: application/json
+X-API-Key: minha-chave-secreta-123
 
 # ### Distância Euclidiana - Sucesso
 # POST http://localhost:8000/api/v1/vetores/distancia

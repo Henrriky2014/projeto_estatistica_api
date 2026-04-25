@@ -13,7 +13,7 @@ def calculo_max(valores:list[float]):
     return np.max(valores)
 
 def calculo_amp(valores:list[float]):
-    return np.max(valores) - np.min(valores)
+    return float(np.max(valores) - np.min(valores))
 
 def calculo_var(valores:list[float]):
     return round(np.var(valores),1)
